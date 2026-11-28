@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* Home text */
+@keyframes revealWord {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+    filter: blur(8px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.animate-reveal-word {
+  animation: revealWord 0.8s ease-out forwards;
+}
+
+.animate-reveal-word-delay {
+  opacity: 0;
+  animation: revealWord 0.8s ease-out 0.4s forwards;
+}
+
+/* ========================================
+   MY REQUESTS - TABLE HEADER
+======================================== */
+
+.custom-request-table .ant-table-thead > tr > th {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  border-bottom: 1px solid #1d4ed8 !important;
+}
+
+/* Header text */
+.custom-request-table .ant-table-thead > tr > th .ant-table-column-title {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+/* Header separator */
+.custom-request-table .ant-table-thead > tr > th::before {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Header hover */
+.custom-request-table .ant-table-thead > tr > th:hover {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+/* Table body row hover */
+.custom-request-table .ant-table-tbody > tr:hover > td {
+  background-color: #f8fafc !important;
+}
+
+
+
+/* Reqest Book */
+
+/* Book Requests Table Header */
+.book-requests-table .ant-table-thead > tr > th {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+/* Remove Ant Design header separator */
+.book-requests-table .ant-table-thead > tr > th::before {
+  background-color: transparent !important;
+}
+
+/* Keep blue background on header hover */
+.book-requests-table .ant-table-thead > tr > th:hover {
+  background-color: #2563eb !important;
+}
+
+
+/* issue title code */
+/* Blue table header with white text */
+.overdue-table .ant-table-thead > tr > th {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+/* Remove default header separator */
+.overdue-table .ant-table-thead > tr > th::before {
+  background-color: transparent !important;
+}
+
+/* Maintain blue on header hover */
+.overdue-table .ant-table-thead > tr > th:hover {
+  background-color: #2563eb !important;
+}
+
+
+
